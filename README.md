@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="info.svg" alt="Arman Jabari" />
+  <img src="langs.svg" alt="Arman Jabari" />
 </div>
